@@ -2,7 +2,6 @@
 
 Network-wide ad and tracker blocking for my home lab, using Pi-hole as a local DNS server.
 
-
 ## Goal
 
 Filter unwanted domains for every device on my network and get hands-on practice with Linux, DNS, DHCP and network scanning.

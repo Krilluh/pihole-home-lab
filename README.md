@@ -2,7 +2,6 @@
 
 Network-wide ad and tracker blocking for my home lab, using Pi-hole as a local DNS server.
 
-> **Status:** in progress. Scan results, screenshots and troubleshooting notes will be added as I test.
 
 ## Goal
 

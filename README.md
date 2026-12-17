@@ -2,7 +2,7 @@
 
 Network-wide ad and tracker blocking for my home lab, using Pi-hole as a local DNS server.
 
-<img src="pi4-board.jpg" alt="Raspberry Pi 4 Model B with 128 GB microSD card" width="600">
+<img src="pi4-board.jpg" alt="Raspberry Pi 4 Model B with a microSD card" width="600">
 
 ## Goal
 
@@ -11,7 +11,7 @@ Filter unwanted domains for every device on my network and get hands-on practice
 ## Hardware and software
 
 - Raspberry Pi 4 Model B (4 GB RAM) in a 3D-printed case
-- SanDisk Extreme PLUS 128 GB microSD card
+- 32 GB microSD card
 - Network switch for a wired connection
 - Raspberry Pi OS Lite
 - Pi-hole
